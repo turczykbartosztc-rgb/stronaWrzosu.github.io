@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Oficjalna strona LKS Wrzos Krempna – beskidzka piłka nożna z charakterem. Historia, aktualności, drużyna i galeria klubu.">
+    <title>LKS Wrzos Krempna - Oficjalna strona klubu</title>
+
+    <!-- Preload krytycznych zasobów -->
+    <link rel="preload" href="nowy.css" as="style">
+    <link rel="stylesheet" href="1.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" 
+          integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCu2o" 
+          crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <style>
+        /* Minimalny krytyczny CSS inline – zapewnia styl nawet jeśli zewnętrzny CSS się nie załaduje */
+        .hero { 
+            height: 92vh; 
+            min-height: 680px; 
+            background: linear-gradient(rgba(0,0,0,0.78), rgba(0,0,0,0.82)), url('wrzos4.png') center/cover no-repeat; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            text-align: center; 
+            color: white; 
+        }
+        .gold { color: #0ac749; }
+        .cta-btn {
+            background: #0ac749;
+            color: #000;
+            padding: 16px 42px;
+            border-radius: 50px;
+            font-size: 1.25rem;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">LKS <span class="gold">WRZOS</span> KREMPNA</a>
+            <ul>
+                <li><a href="#historia">Historia</a></li>
+                <li><a href="#aktualnosci">Aktualności</a></li>
+                <li><a href="#wydarzenia">Wydarzenia</a></li>
+                <li><a href="#druzyna">Drużyna</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#stadion">Stadion</a></li>
+                <li><a href="#tabela">Tabela</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>LKS WRZOS<br><span class="gold">KREMPNA</span></h1>
+            <p class="tagline">Beskidzka pasja • Lokalna duma • Piłka nożna z charakterem</p>
+            <a href="#aktualnosci" class="cta-btn">Zobacz najnowsze aktualności</a>
+        </div>
+    </section>
+
+    <!-- Historia -->
+    <section id="historia" class="section">
+        <div class="container">
+            <h2>Historia</h2>
+            <div class="content-grid">
+                <div class="text">
+                    <p>Ludowy Klub Sportowy Wrzos Krempna został założony w 2006 roku w malowniczej wsi Krempna w województwie podkarpackim. Klub powstał z inicjatywy lokalnych mieszkańców i od początku skupia się na rozwijaniu piłki nożnej w gminie Krempna oraz promocji aktywności sportowej wśród młodzieży i seniorów.</p>
+                    <p>Przez lata Wrzos brał udział w rozgrywkach klas niższych Podkarpackiego ZPN (głównie Klasa B grupa Krosno). Mimo skromnych środków klub regularnie wystawia drużynę seniorów i grupy młodzieżowe, dbając o integrację lokalnej społeczności.</p>
+                </div>
+                <div class="image-container">
+                    <img src="wrzos2.png" alt="Historia LKS Wrzos Krempna" width="800" height="533" loading="lazy" decoding="async">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aktualności -->
+    <section id="aktualnosci" class="section dark">
+        <div class="container">
+            <h2>Aktualności</h2>
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="date">Kwiecień 2026</div>
+                    <h3>Powrót do rozgrywek seniorskich</h3>
+                    <p>Po przerwie LKS Wrzos Krempna wraca do Klasy B. Trwają intensywne przygotowania i budowa nowego składu.</p>
+                </div>
+                <div class="news-card">
+                    <div class="date">Marzec 2026</div>
+                    <h3>Młodzież w akcji</h3>
+                    <p>Grupy młodzieżowe rozpoczęły treningi. Zapraszamy wszystkich chętnych chłopców z gminy Krempna!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wydarzenia -->
+    <section id="wydarzenia" class="section">
+        <div class="container">
+            <h2>Najważniejsze wydarzenia</h2>
+            <div class="events">
+                <div class="event"><span class="year">2006</span> – Założenie klubu</div>
+                <div class="event"><span class="year">2014–2022</span> – Regularne występy w Klasie B (grupa Krosno)</div>
+                <div class="event"><span class="year">2015</span> – Udane mecze przeciwko silniejszym rywalom</div>
+                <div class="event"><span class="year">2022/2023</span> – Wycofanie seniorów z powodu braków kadrowych</div>
+                <div class="event highlight"><span class="year">2025/2026</span> – Powrót do rozgrywek młodzieżowych i seniorskich</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Drużyna -->
+    <section id="druzyna" class="section dark">
+        <div class="container">
+            <h2>Nasza Drużyna</h2>
+            <div class="team-grid">
+                <div class="team-card">
+                    <h3>Seniorzy</h3>
+                    <p>Klasa B – Podkarpacki ZPN (grupa Krosno)</p>
+                    <p class="info">Budujemy silny, lokalny skład po przerwie</p>
+                </div>
+                <div class="team-card">
+                    <h3>Młodzież</h3>
+                    <p>Grupy młodzieżowe w rozgrywkach Podkarpackiego ZPN</p>
+                    <p class="info">Rozwój młodych talentów z gminy Krempna</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria" class="section">
+        <div class="container">
+            <h2>Galeria</h2>
+            <div class="gallery">
+                <div class="gallery-item"><img src="wrzos1.png" alt="Mecz LKS Wrzos Krempna" width="600" height="400" loading="lazy" decoding="async"></div>
+                <div class="gallery-item"><img src="wrzos3.png" alt="Stadion LKS Wrzos Krempna" width="600" height="400" loading="lazy" decoding="async"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stadion -->
+    <section id="stadion" class="section dark">
+        <div class="container">
+            <h2>Lokalizacja stadionu</h2>
+            <div class="content-grid">
+                <div class="text">
+                    <p><strong>Gminny Stadion Sportowy w Kotaniu / boisko w Krempnej</strong></p>
+                    <p>Adres: Krempna 85, 38-232 Krempna</p>
+                    <p>Klub korzysta z gminnego obiektu sportowego w Kotaniu. Skromny, ale urokliwie położony wśród beskidzkich wzgórz stadion pozwala na rozgrywanie meczów i treningi.</p>
+                </div>
+                <div class="image-container">
+                    <img src="Zrzut ekranu 2026-03-24 205356.png" alt="Stadion LKS Wrzos Krempna" width="800" height="533" loading="lazy" decoding="async">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tabela -->
+    <section id="tabela" class="section">
+        <div class="container">
+            <h2>Obecna pozycja w tabeli</h2>
+            <div class="content">
+                <p><strong>Sezon 2025/2026 – Klasa B (Podkarpacki ZPN – grupa Krosno)</strong></p>
+                <p class="highlight">LKS Wrzos Krempna zajmuje aktualnie jedną z pozycji w dolnej części tabeli.</p>
+                <p>Klub skupia się przede wszystkim na rozwoju drużyn młodzieżowych i stabilizacji seniorskiej.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section id="kontakt" class="section dark">
+        <div class="container">
+            <h2>Kontakt</h2>
+            <div class="contact-grid">
+                <div class="contact-item"><i class="fas fa-map-marker-alt"></i> Krempna 85<br>38-232 Krempna</div>
+                <div class="contact-item"><i class="fas fa-envelope"></i> krempna111@wp.pl</div>
+                <div class="contact-item"><i class="fas fa-phone"></i> +48 120 120 120</div>
+            </div>
+        </div>
+    </section>
+
+    <button class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Powrót na górę">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <footer>
+        <p>&copy; 2026 LKS Wrzos Krempna</p>
+        <p>Strona stworzona z miłości do beskidzkiej piłki</p>
+    </footer>
+
+</body>
+</html>
